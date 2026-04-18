@@ -8,3 +8,4 @@ The project simulates a dashboard for ML-model management.
 - Python (Backend)
 - Vanilla JS (Validation)
 - CSS3 (Visuals)
+Cherry-picked module: Validation Logic
